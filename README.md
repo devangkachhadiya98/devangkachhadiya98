@@ -1,30 +1,79 @@
-### Hi, I'm Devang Kachhadiya
+# Devang Keshavlal Kachhadiya
 
-Research Fellow in **Applied Machine Learning & Scientific AI** at the **University of Duisburg-Essen (UDE)** (DFG CRC/TRR 196 MARIE, M05) and **M.Sc. Computational Mechanics** graduate. I translate physics, FEM simulations, and noisy experimental sensor data into end-to-end, GPU-accelerated ML pipelines alongside production desktop and systems engineering.
+**Computational Mechanics · ML & Physics-Guided AI · Simulation**
 
-- **Research & Industrial AI** *(private / NDA / pre-publication)*:
-  - **Physics-Guided Neural Networks (UDE):** Developed `DRSC-Net` and a differentiable PGNN coupling FFT and HITRAN physics priors with a 1D-CNN in a Python/TensorFlow GPU pipeline (up to 97% magnitude and 94% phase correction at high humidity), plus a climate-controlled TOPTICA THz-TDS demonstrator with Arduino/BME280 sensor acquisition.
-  - **Deep Learning FEM Surrogates (FORVIA HELLA):** Converted nonlinear 2D Ansys Maxwell electromagnetic FEM simulations (1,880-simulation dataset) into custom Multi-Head Attention U-Net and Pix2Pix cGAN surrogates, achieving 40-60x faster inference (66-95 ms vs. 4 s) at 94-98% FEM accuracy.
-  - **Reduced-Order Modeling (UDE):** Built Julia Autoencoder/VAE reduced-order models for FEM parameter identification with HPC hyperparameter sweeps and ParaView field validation.
-- **Public Engineering Portfolio** *(below)*: Self-contained Windows desktop software demonstrating clean modular architecture, hardware/GPU telemetry, DST-safe scheduling, automated xUnit test suites, Docker test containers, GitHub Actions CI/CD, and Inno Setup packaging.
+M.Sc. Computational Mechanics focused on Applied ML & Scientific AI at the **University of Duisburg-Essen (DFG-SFB/TRR 196 MARIE, M05)**. I develop and validate ML models in Python from simulation or experimental measurement datasets all the way to tested, installable software packages.
+
+[LinkedIn](https://de.linkedin.com/in/devang-keshavlal-kachhadiya) · Duisburg, Germany · German (B2 Goethe-Zertifikat) · English (C1)
 
 ---
 
-### Selected Public Repositories
+### End-to-End Engineering Workflow
 
-| Project | Focus | Engineering Highlights |
+```mermaid
+flowchart LR
+    Data["Simulation & Lab Sensors<br/>Ansys FEM · THz-TDS · BME280"] --> Model["Physics-Guided ML & Surrogates<br/>PGNN · Attention U-Net · cGAN · VAE"]
+    Model --> Eval["Rigorous Validation<br/>Held-Out OOD · Uncertainty · Convergence"]
+    Eval --> Ship["Tested Software Delivery<br/>CLI / Desktop · CI/CD · Docker"]
+```
+
+---
+
+### Applied ML & Simulation Highlights *(Private / NDA / Pre-Publication)*
+
+| Domain & Role | Problem & Architecture | Verified Impact |
 | :--- | :--- | :--- |
-| [**CrossSpace**](https://github.com/devangkachhadiya98/crossspace) | Hardware Telemetry, GPU Compute Stress & Diagnostics | `.NET 9`, WPF, WebView2 (zero-port IPC), SQLite WAL time-series store, Direct3D 11 compute shaders, NVML/WDDM/WMI collectors, 45 xUnit tests, CI/CD & Inno Setup |
-| [**LongTimer**](https://github.com/devangkachhadiya98/long-timer) | Long-Horizon Scheduling, Layered Overlays & Trackers | `.NET 8`, WinForms, Win32 `UpdateLayeredWindow` alpha rendering, DST-safe scheduling, atomic XML persistence, 38 xUnit tests + 141 headless UI checks, Docker & CI/CD |
-| [**PulseJiggler**](https://github.com/devangkachhadiya98/pulse-jiggler) | Windows Power Management & Input-Hook Utility | `.NET 8`, WinUI 3, Win32 `PowerCreateRequest` & low-level input hooks, closed-loop trajectory math, 52 xUnit tests + Win32 smoke suite, CI/CD & Inno Setup |
+| **Physics-Guided Neural Network (PGNN)**<br/>*Researcher · University of Duisburg-Essen (2026-Present)* | Corrects water-vapor artifacts in Terahertz (THz-TDS) measurements. Built as a GPU-accelerated Python/TensorFlow installable CLI package with automated tests, reproducible evaluation reports, and an Arduino/BME280 live dashboard + data logger on a TOPTICA TeraFlash setup. | Validated on a held-out 4-mm polystyrene sample: **up to 96.3% lower magnitude error and 93.5% lower phase error**, with dry reference spectra unchanged. |
+| **Deep Learning FEM Surrogates**<br/>*M.Sc. Thesis (Grade 1.3) · FORVIA HELLA E-LAB* | Replaced nonlinear 2D Ansys Maxwell electromagnetic FEM simulations with a two-stage Multi-Head Attention U-Net and Pix2Pix cGAN (custom layers, Mish/Swish, hybrid losses) trained on 1,880 automated FEM runs. | **40-60x faster inference** (66-95 ms vs. 4 s) while preserving **94-98% FEM accuracy** for virtual variant studies. |
+| **Reduced-Order Modeling (ROM)**<br/>*Research Assistant · UDE Structural Statics & Dynamics* | Built Julia Autoencoder/VAE reduced-order models for FEM parameter identification, paired with automated HPC hyperparameter sweeps, ParaView field evaluation, and analytical vs. numerical derivative checks. | Documented accuracy and convergence benchmarks across cluster runs. |
 
 ---
 
-### Core Technical Stack
+### Selected Public Software Repositories
 
-- **Programming:** Python (NumPy, SciPy, pandas, OpenCV), Julia, MATLAB, Fortran 90, C# / .NET 8-9
-- **ML & Scientific AI:** PyTorch, TensorFlow/Keras, scikit-learn, Physics-Guided ML (PGNN), Surrogate & Reduced-Order Modeling (ROM), 1D-CNN, Attention U-Net, cGAN (Pix2Pix), Autoencoder/VAE
-- **Simulation & Signals:** FEM/FEA, Ansys (Maxwell, APDL), Abaqus, ParaView, Signal & Time-Series Processing (FFT/IFFT), Sensor Acquisition (Arduino/BME280)
-- **Software & Systems:** WPF, WinUI 3, WinForms, SQLite, Win32 Interop, Git, GitHub Actions (CI/CD & Build Attestations), Docker, xUnit, Inno Setup, HPC/GPU Clusters, Agentic Coding (Claude, Codex, Antigravity)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/devangkachhadiya98/crossspace">
+        <img src="https://raw.githubusercontent.com/devangkachhadiya98/crossspace/main/docs/screenshots/hero-showcase.png" alt="CrossSpace Hardware Telemetry Dashboard" />
+      </a>
+      <p><strong><a href="https://github.com/devangkachhadiya98/crossspace">CrossSpace</a></strong><br/>
+      Offline-first hardware telemetry, GPU compute stress lab & thermal analytics suite.</p>
+      <p><code>.NET 9</code> · <code>WPF</code> · <code>WebView2</code> · <code>SQLite WAL</code> · <code>D3D11</code><br/>
+      45 xUnit tests · CI/CD · Inno Setup</p>
+      <p><a href="https://github.com/devangkachhadiya98/crossspace">Code</a> · <a href="https://github.com/devangkachhadiya98/crossspace/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/devangkachhadiya98/crossspace/releases/tag/v1.0.0">v1.0.0 Release</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/devangkachhadiya98/long-timer">
+        <img src="https://raw.githubusercontent.com/devangkachhadiya98/long-timer/main/docs/screenshots/hero-showcase.png" alt="LongTimer Desktop Studio and Overlays" />
+      </a>
+      <p><strong><a href="https://github.com/devangkachhadiya98/long-timer">LongTimer</a></strong><br/>
+      Long-horizon countdowns, DST-safe recurring schedules, alpha overlays & trackers.</p>
+      <p><code>.NET 8</code> · <code>WinForms</code> · <code>Win32 Alpha</code> · <code>Docker</code><br/>
+      38 xUnit + 141 UI checks · CI/CD</p>
+      <p><a href="https://github.com/devangkachhadiya98/long-timer">Code</a> · <a href="https://github.com/devangkachhadiya98/long-timer/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/devangkachhadiya98/long-timer/releases/tag/v1.0.0">v1.0.0 Release</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/devangkachhadiya98/pulse-jiggler">
+        <img src="https://raw.githubusercontent.com/devangkachhadiya98/pulse-jiggler/main/docs/screenshots/hero-showcase.png" alt="PulseJiggler WinUI 3 Studio" />
+      </a>
+      <p><strong><a href="https://github.com/devangkachhadiya98/pulse-jiggler">PulseJiggler</a></strong><br/>
+      Windows power-request manager, closed-loop pointer trajectories & weekly scheduler.</p>
+      <p><code>.NET 8</code> · <code>WinUI 3</code> · <code>Win32 Hooks</code> · <code>xUnit</code><br/>
+      52 xUnit + Win32 smoke · CI/CD</p>
+      <p><a href="https://github.com/devangkachhadiya98/pulse-jiggler">Code</a> · <a href="https://github.com/devangkachhadiya98/pulse-jiggler/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/devangkachhadiya98/pulse-jiggler/releases/tag/v1.0.0">v1.0.0 Release</a></p>
+    </td>
+  </tr>
+</table>
 
-**Links & Languages:** [LinkedIn](https://de.linkedin.com/in/devang-keshavlal-kachhadiya) · Duisburg, Germany · German (B2 Goethe-Zertifikat) · English (C1)
+---
+
+### Technical Stack
+
+| Area | Tools & Methods |
+| :--- | :--- |
+| **Programming** | Python (NumPy, SciPy, pandas, OpenCV), Julia, MATLAB, Fortran 90, C# (.NET 8/9) |
+| **ML & Scientific AI** | TensorFlow/Keras, PyTorch, scikit-learn, Physics-Guided Neural Networks (PGNN), Surrogate Modeling, Reduced-Order Modeling (ROM), 1D-CNN, Attention U-Net, Pix2Pix cGAN, Autoencoder/VAE |
+| **Validation & HPC** | Model Selection, Hyperparameter Optimization, Stratified Cross-Validation, Convergence & Error Analysis, Uncertainty Estimation, GPU Training on HPC Clusters |
+| **Simulation & Measurement** | FEM/FEA, Ansys Maxwell, Ansys APDL, Abaqus, ParaView, Time-Series & FFT/IFFT Signal Processing, THz-TDS, Arduino / BME280 |
+| **Software & Delivery** | Git, GitHub Actions (CI/CD & Build Attestations), Docker, Conda, xUnit, WPF / WinUI 3 / WinForms, SQLite, Win32 Interop, Inno Setup, LaTeX, Agentic Coding (Claude, Codex, Antigravity) |
