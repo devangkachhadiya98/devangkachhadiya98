@@ -1,4 +1,4 @@
-#devangkachhadiya98
+devangkachhadiya98
 
 ### Hi, I'm Devang Kachhadiya
 
