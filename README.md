@@ -29,7 +29,7 @@ flowchart LR
 
 ---
 
-### Selected Public Software Repositories
+### Public Software Repositories
 
 <table>
   <tr>
