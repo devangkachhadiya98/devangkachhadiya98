@@ -1,14 +1,12 @@
-devangkachhadiya98
-
 ### Hi, I'm Devang Kachhadiya
 
-Researcher at the **University of Duisburg-Essen (UDE)** (Chair of Communication Systems, DFG-SFB/TRR 196) focused on **Applied ML, Scientific AI, Computational Mechanics, and Simulation**, alongside production desktop and systems software engineering.
+Research Fellow in **Applied Machine Learning & Scientific AI** at the **University of Duisburg-Essen (UDE)** (DFG CRC/TRR 196 MARIE, M05) and **M.Sc. Computational Mechanics** graduate. I translate physics, FEM simulations, and noisy experimental sensor data into end-to-end, GPU-accelerated ML pipelines alongside production desktop and systems engineering.
 
 - **Research & Industrial AI** *(private / NDA / pre-publication)*:
-  - **Physics-Guided Neural Networks (UDE):** Python/TensorFlow GPU pipeline reducing THz-TDS water-vapor artifacts by up to 97% (magnitude) and 94% (phase), plus Arduino/BME280 lab sensor automation and live logging on a TOPTICA TeraFlash setup.
-  - **Deep Learning FEM Surrogates (FORVIA HELLA):** Replaced nonlinear 2D Ansys Maxwell FEM simulations with neural surrogates achieving 40-60x speedup at 94-98% accuracy.
-  - **Reduced-Order Modeling (UDE):** Julia-based ROMs for FEM parameter identification.
-- **Public Engineering Portfolio** *(below)*: Production-structured desktop applications demonstrating clean architecture, hardware/GPU telemetry, deterministic scheduling, automated xUnit test suites, Docker test containers, and GitHub Actions CI/CD pipelines.
+  - **Physics-Guided Neural Networks (UDE):** Developed `DRSC-Net` and a differentiable PGNN coupling FFT and HITRAN physics priors with a 1D-CNN in a Python/TensorFlow GPU pipeline (up to 97% magnitude and 94% phase correction at high humidity), plus a climate-controlled TOPTICA THz-TDS demonstrator with Arduino/BME280 sensor acquisition.
+  - **Deep Learning FEM Surrogates (FORVIA HELLA):** Converted nonlinear 2D Ansys Maxwell electromagnetic FEM simulations (1,880-simulation dataset) into custom Multi-Head Attention U-Net and Pix2Pix cGAN surrogates, achieving 40-60x faster inference (66-95 ms vs. 4 s) at 94-98% FEM accuracy.
+  - **Reduced-Order Modeling (UDE):** Built Julia Autoencoder/VAE reduced-order models for FEM parameter identification with HPC hyperparameter sweeps and ParaView field validation.
+- **Public Engineering Portfolio** *(below)*: Self-contained Windows desktop software demonstrating clean modular architecture, hardware/GPU telemetry, DST-safe scheduling, automated xUnit test suites, Docker test containers, GitHub Actions CI/CD, and Inno Setup packaging.
 
 ---
 
@@ -22,10 +20,11 @@ Researcher at the **University of Duisburg-Essen (UDE)** (Chair of Communication
 
 ---
 
-### Core Stack
+### Core Technical Stack
 
-- **Scientific AI & Simulation:** Python, TensorFlow, PyTorch, NumPy/SciPy, Julia, Ansys Maxwell (FEM), Physics-Guided ML, Surrogate Modeling
-- **Software & Systems Engineering:** C#, .NET 8/9, WPF, WinUI 3, WinForms, SQLite, Win32 Interop, Arduino / Embedded Sensors (BME280)
-- **Engineering Workflow:** Git, GitHub Actions (CI/CD & Artifact Attestations), Docker, xUnit, Inno Setup
+- **Programming:** Python (NumPy, SciPy, pandas, OpenCV), Julia, MATLAB, Fortran 90, C# / .NET 8-9
+- **ML & Scientific AI:** PyTorch, TensorFlow/Keras, scikit-learn, Physics-Guided ML (PGNN), Surrogate & Reduced-Order Modeling (ROM), 1D-CNN, Attention U-Net, cGAN (Pix2Pix), Autoencoder/VAE
+- **Simulation & Signals:** FEM/FEA, Ansys (Maxwell, APDL), Abaqus, ParaView, Signal & Time-Series Processing (FFT/IFFT), Sensor Acquisition (Arduino/BME280)
+- **Software & Systems:** WPF, WinUI 3, WinForms, SQLite, Win32 Interop, Git, GitHub Actions (CI/CD & Build Attestations), Docker, xUnit, Inno Setup, HPC/GPU Clusters, Agentic Coding (Claude, Codex, Antigravity)
 
-**Links:** [LinkedIn](https://de.linkedin.com/in/devang-keshavlal-kachhadiya) · Duisburg, Germany
+**Links & Languages:** [LinkedIn](https://de.linkedin.com/in/devang-keshavlal-kachhadiya) · Duisburg, Germany · German (B2 Goethe-Zertifikat) · English (C1)
