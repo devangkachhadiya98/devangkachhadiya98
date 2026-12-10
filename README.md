@@ -2,7 +2,7 @@
 
 ### Hi, I'm Devang Kachhadiya
 
-Doctoral Researcher at the **University of Duisburg-Essen (UDE)** (Chair of Communication Systems, DFG-SFB/TRR 196) focused on **Applied ML, Scientific AI, Computational Mechanics, and Simulation**, alongside production desktop and systems software engineering.
+Researcher at the **University of Duisburg-Essen (UDE)** (Chair of Communication Systems, DFG-SFB/TRR 196) focused on **Applied ML, Scientific AI, Computational Mechanics, and Simulation**, alongside production desktop and systems software engineering.
 
 - **Research & Industrial AI** *(private / NDA / pre-publication)*:
   - **Physics-Guided Neural Networks (UDE):** Python/TensorFlow GPU pipeline reducing THz-TDS water-vapor artifacts by up to 97% (magnitude) and 94% (phase), plus Arduino/BME280 lab sensor automation and live logging on a TOPTICA TeraFlash setup.
