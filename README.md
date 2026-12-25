@@ -33,6 +33,22 @@ flowchart LR
 
 <table>
   <tr>
+    <td valign="top">
+      <a href="https://github.com/devangkachhadiya98/surroguard">
+        <img src="https://raw.githubusercontent.com/devangkachhadiya98/surroguard/main/reports/figures/example_far_ood_fallback.png" alt="SurroGuard Far-OOD Fallback Verification" />
+      </a>
+      <p><strong><a href="https://github.com/devangkachhadiya98/surroguard">SurroGuard</a></strong> <em>(Featured Scientific ML Project)</em><br/>
+      Risk-gated neural PDE surrogate serving with zero-label discrete PDE residual, 3-seed U-Net ensemble UQ, split conformal error bounds, automatic exact SciPy sparse fallback, and SQLite OOD capture queue.</p>
+      <p><strong>Highlights:</strong> 2nd-order MMS solver (<code>2.0007</code>, <code>2.0002</code>) · ONNX FP32 parity (<code>3.58e-07</code>) · reduces ID SLA violations <code>18.00% -&gt; 0.33%</code> and Far-OOD silent failures <code>100% -&gt; 0.00%</code> (vs. <code>43.50%</code> residual-only).</p>
+      <p><code>Python</code> · <code>PyTorch</code> · <code>ONNX Runtime</code> · <code>SciPy</code> · <code>Split Conformal</code> · <code>FastAPI</code> · <code>Streamlit</code> · <code>Docker</code><br/>
+      13 Pytest + MMS checks · CI/CD · MIT</p>
+      <p><a href="https://github.com/devangkachhadiya98/surroguard">Code</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/architecture.md">Architecture</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/model_card.md">Model Card</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/results.md">Results</a></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/devangkachhadiya98/crossspace">
         <img src="https://raw.githubusercontent.com/devangkachhadiya98/crossspace/main/docs/screenshots/hero-showcase.png" alt="CrossSpace Hardware Telemetry Dashboard" />
@@ -40,8 +56,8 @@ flowchart LR
       <p><strong><a href="https://github.com/devangkachhadiya98/crossspace">CrossSpace</a></strong><br/>
       Offline-first hardware telemetry, GPU compute stress lab & thermal analytics suite.</p>
       <p><code>.NET 9</code> · <code>WPF</code> · <code>WebView2</code> · <code>SQLite WAL</code> · <code>D3D11</code><br/>
-      45 xUnit tests · CI/CD · Inno Setup</p>
-      <p><a href="https://github.com/devangkachhadiya98/crossspace">Code</a> · <a href="https://github.com/devangkachhadiya98/crossspace/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/devangkachhadiya98/crossspace/releases/tag/v1.0.0">v1.0.0 Release</a></p>
+      69 xUnit tests · CI/CD · Inno Setup</p>
+      <p><a href="https://github.com/devangkachhadiya98/crossspace">Code</a> · <a href="https://github.com/devangkachhadiya98/crossspace/blob/main/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/devangkachhadiya98/crossspace/releases/tag/v1.0.1">v1.0.1 Release</a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/devangkachhadiya98/long-timer">
@@ -73,7 +89,7 @@ flowchart LR
 | Area | Tools & Methods |
 | :--- | :--- |
 | **Programming** | Python (NumPy, SciPy, pandas, OpenCV), Julia, MATLAB, Fortran 90, C# (.NET 8/9) |
-| **ML & Scientific AI** | TensorFlow/Keras, PyTorch, scikit-learn, Physics-Guided Neural Networks (PGNN), Surrogate Modeling, Reduced-Order Modeling (ROM), 1D-CNN, Attention U-Net, Pix2Pix cGAN, Autoencoder/VAE |
-| **Validation & HPC** | Model Selection, Hyperparameter Optimization, Stratified Cross-Validation, Convergence & Error Analysis, Uncertainty Estimation, GPU Training on HPC Clusters |
+| **ML & Scientific AI** | TensorFlow/Keras, PyTorch, ONNX Runtime, scikit-learn, Physics-Guided Neural Networks (PGNN), Surrogate Modeling, Reduced-Order Modeling (ROM), 1D-CNN, Attention U-Net, Pix2Pix cGAN, Autoencoder/VAE |
+| **Validation & HPC** | Split Conformal Prediction, Model Selection, Hyperparameter Optimization, Stratified Cross-Validation, Convergence & Error Analysis, Uncertainty Estimation, GPU Training on HPC Clusters |
 | **Simulation & Measurement** | FEM/FEA, Ansys Maxwell, Ansys APDL, Abaqus, ParaView, Time-Series & FFT/IFFT Signal Processing, THz-TDS, Arduino / BME280 |
-| **Software & Delivery** | Git, GitHub Actions (CI/CD & Build Attestations), Docker, Conda, xUnit, WPF / WinUI 3 / WinForms, SQLite, Win32 Interop, Inno Setup, LaTeX, Agentic Coding (Claude, Codex, Antigravity) |
+| **Software & Delivery** | Git, GitHub Actions (CI/CD & Build Attestations), Docker, FastAPI, Streamlit, Prometheus, Conda, xUnit, WPF / WinUI 3 / WinForms, SQLite, Win32 Interop, Inno Setup, LaTeX, Agentic Coding (Claude, Codex, Antigravity) |
