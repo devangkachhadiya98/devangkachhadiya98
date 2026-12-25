@@ -39,10 +39,10 @@ flowchart LR
       </a>
       <p><strong><a href="https://github.com/devangkachhadiya98/surroguard">SurroGuard</a></strong> <em>(Featured Scientific ML Project)</em><br/>
       Risk-gated neural PDE surrogate serving with zero-label discrete PDE residual, 3-seed U-Net ensemble UQ, split conformal error bounds, automatic exact SciPy sparse fallback, and SQLite OOD capture queue.</p>
-      <p><strong>Highlights:</strong> 2nd-order MMS solver (<code>2.0007</code>, <code>2.0002</code>) · ONNX FP32 parity (<code>3.58e-07</code>) · reduces ID SLA violations <code>18.00% -&gt; 0.33%</code> and Far-OOD silent failures <code>100% -&gt; 0.00%</code> (vs. <code>43.50%</code> residual-only).</p>
+      <p><strong>Highlights:</strong> 2nd-order MMS solver (<code>2.0007</code>, <code>2.0002</code>) · Hard-BC ONNX ensemble (val Rel L2 <code>0.0193</code>, parity <code>3.58e-07</code>) · Jacobi residual Spearman <code>0.956</code> · ID fallback <code>15.0%</code> at <code>96.0%</code> coverage &amp; <code>0.00%</code> Far-OOD SLA violations across all tolerances · <code>16.21x</code> GPU / <code>3.99x</code> CPU speedup at <code>256x256</code>.</p>
       <p><code>Python</code> · <code>PyTorch</code> · <code>ONNX Runtime</code> · <code>SciPy</code> · <code>Split Conformal</code> · <code>FastAPI</code> · <code>Streamlit</code> · <code>Docker</code><br/>
-      13 Pytest + MMS checks · CI/CD · MIT</p>
-      <p><a href="https://github.com/devangkachhadiya98/surroguard">Code</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/architecture.md">Architecture</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/model_card.md">Model Card</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/results.md">Results</a></p>
+      15 Pytest + MMS checks · CI/CD · MIT</p>
+      <p><a href="https://github.com/devangkachhadiya98/surroguard">Code</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/architecture.md">Architecture</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/model_card.md">Model Card</a> · <a href="https://github.com/devangkachhadiya98/surroguard/blob/main/docs/results.md">Results</a> · <a href="https://github.com/devangkachhadiya98/surroguard/releases/tag/v0.2.0">v0.2.0 Release</a></p>
     </td>
   </tr>
 </table>
